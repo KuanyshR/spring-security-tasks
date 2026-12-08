@@ -1,0 +1,15 @@
+body { font-family: system-ui, sans-serif; background: #f3f4f6; margin: 0; }
+.card { max-width: 420px; margin: 8vh auto; background: #fff; padding: 2rem; border-radius: 12px;
+        box-shadow: 0 4px 18px rgba(0,0,0,.08); }
+h1 { font-size: 1.4rem; margin-top: 0; }
+label { display: block; margin: .8rem 0 .2rem; font-size: .9rem; }
+input[type=email], input[type=password], input[type=text], textarea {
+  width: 100%; box-sizing: border-box; padding: .6rem; border: 1px solid #c8ccd2; border-radius: 8px; font: inherit; }
+button { margin-top: 1rem; padding: .6rem 1.2rem; border: 0; border-radius: 8px; background: #2563eb; color: #fff; font: inherit; cursor: pointer; }
+button.secondary { background: #6b7280; }
+.msg { padding: .6rem .8rem; border-radius: 8px; margin-bottom: 1rem; font-size: .9rem; }
+.error { background: #fee2e2; color: #991b1b; }
+.info { background: #dcfce7; color: #166534; }
+.warn { background: #fef3c7; color: #92400e; }
+ul { padding-left: 1.2rem; }
+pre { white-space: pre-wrap; word-break: break-word; background: #f3f4f6; padding: 1rem; border-radius: 8px; }

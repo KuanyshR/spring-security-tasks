@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Logout</title>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<main class="card">
+    <h1>Log out</h1>
+    <p>Are you sure you want to end your session?</p>
+    <form th:action="@{/logout}" method="post">
+        <button type="submit">Yes, log me out</button>
+        <a th:href="@{/}"><button type="button" class="secondary">Cancel</button></a>
+    </form>
+</main>
+</body>
+</html>

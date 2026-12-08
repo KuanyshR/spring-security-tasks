@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Link created</title>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<main class="card" style="max-width:560px">
+    <h1>Your one-time link</h1>
+    <p>Send this link to the recipient. It works <strong>once</strong>; after that the secret is deleted.
+       The recipient must log in with a STANDARD account.</p>
+    <input type="text" readonly th:value="${link}" onclick="this.select()">
+    <p class="msg warn" style="margin-top:1rem">This link is shown only now. Reloading this page will not show it again.</p>
+    <a th:href="@{/}">Share another secret</a>
+    <div th:replace="~{fragments :: logout}"></div>
+</main>
+</body>
+</html>
