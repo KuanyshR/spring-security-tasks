@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org"
+      xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head>
+    <meta charset="UTF-8">
+    <title>Home</title>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<main class="card">
+    <h1>Welcome, <span sec:authentication="name">user</span></h1>
+    <p>Your permissions: <code sec:authentication="authorities">[]</code></p>
+    <ul>
+        <li><a th:href="@{/about}">/about</a> (public)</li>
+        <li sec:authorize="hasAuthority('VIEW_INFO')"><a th:href="@{/info}">/info</a> (VIEW_INFO)</li>
+        <li sec:authorize="hasAuthority('VIEW_ADMIN')"><a th:href="@{/admin}">/admin</a> (VIEW_ADMIN)</li>
+        <li sec:authorize="hasAuthority('VIEW_ADMIN')"><a th:href="@{/admin/blocked-users}">/admin/blocked-users</a> (VIEW_ADMIN)</li>
+    </ul>
+    <a th:href="@{/logout}">Log out</a>
+</main>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Reveal secret</title>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<main class="card">
+    <h1>A secret is waiting for you</h1>
+    <p class="msg warn">It will be shown once and then permanently deleted.</p>
+    <form th:action="@{/s/{token}(token=${token})}" method="post">
+        <button type="submit">Reveal secret</button>
+    </form>
+    <div th:replace="~{fragments :: logout}"></div>
+</main>
+</body>
+</html>

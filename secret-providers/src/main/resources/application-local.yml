@@ -1,0 +1,17 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: secret-providers
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/secrets}
+    username: ${DB_USER:postgres}
+    password: ${DB_PASSWORD:postgres}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: update
+
+secrets:
+  ttl: PT24H   # unread secrets are purged after this time
